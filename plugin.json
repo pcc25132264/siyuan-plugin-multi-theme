@@ -1,0 +1,17 @@
+{
+  "name": "siyuan-plugin-multi-theme",
+  "author": "Trae",
+  "url": "https://github.com/siyuan-note/siyuan",
+  "version": "1.0.0",
+  "minAppVersion": "2.10.0",
+  "backends": ["all"],
+  "frontends": ["all"],
+  "displayName": {
+    "default": "Multi Theme",
+    "zh_CN": "百变主题"
+  },
+  "description": {
+    "default": "Provides 12 different themes including VS Code, Notion, Eye Care, etc.",
+    "zh_CN": "提供养眼、护眼、VS Code、Notion 等 12 种主题模式。"
+  }
+}

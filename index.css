@@ -1,0 +1,125 @@
+/* theme.css for 12 modes */
+
+/* 1. Nature (养眼模式) */
+body[data-plugin-multi-theme="nature"] {
+    --b3-theme-background: #e8f5e9;
+    --b3-theme-surface: #c8e6c9;
+    --b3-theme-on-background: #2e7d32;
+    --b3-theme-on-surface: #1b5e20;
+    --b3-border-color: #a5d6a7;
+    --b3-theme-primary: #388e3c;
+    --b3-theme-primary-light: rgba(56, 142, 60, 0.2);
+}
+
+/* 2. Sepia (护眼模式) */
+body[data-plugin-multi-theme="sepia"] {
+    --b3-theme-background: #f4ecd8;
+    --b3-theme-surface: #e8dcc4;
+    --b3-theme-on-background: #5b4636;
+    --b3-theme-on-surface: #43302b;
+    --b3-border-color: #d1bfae;
+    --b3-theme-primary: #8d6e63;
+    --b3-theme-primary-light: rgba(141, 110, 99, 0.2);
+}
+
+/* 3. High Contrast (高对比模式) */
+body[data-plugin-multi-theme="high-contrast"] {
+    --b3-theme-background: #000000;
+    --b3-theme-surface: #000000;
+    --b3-theme-on-background: #ffffff;
+    --b3-theme-on-surface: #ffffff;
+    --b3-border-color: #ffffff;
+    --b3-theme-primary: #ffff00;
+    --b3-theme-primary-light: rgba(255, 255, 0, 0.3);
+}
+
+/* 4. VS Code (VS Code 模式) */
+body[data-plugin-multi-theme="vscode"] {
+    --b3-theme-background: #1e1e1e;
+    --b3-theme-surface: #252526;
+    --b3-theme-on-background: #d4d4d4;
+    --b3-theme-on-surface: #ffffff;
+    --b3-border-color: #3e3e42;
+    --b3-theme-primary: #007acc;
+    --b3-theme-primary-light: rgba(0, 122, 204, 0.2);
+    --b3-scroll-color: rgba(121, 121, 121, 0.4);
+}
+
+/* 5. Notion (Notion 模式) */
+body[data-plugin-multi-theme="notion"] {
+    --b3-theme-background: #ffffff;
+    --b3-theme-surface: #f7f7f5;
+    --b3-theme-on-background: #37352f;
+    --b3-theme-on-surface: #37352f;
+    --b3-border-color: rgba(55, 53, 47, 0.09);
+    --b3-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, "Apple Color Emoji", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol";
+}
+
+/* 6. Ruled Lines (线条模式) */
+body[data-plugin-multi-theme="ruled-lines"] .protyle-wysiwyg [data-node-id] {
+    border-bottom: 1px dashed #e0e0e0;
+    margin-bottom: 4px;
+    padding-bottom: 4px;
+}
+
+/* 7. Minimalist (简洁模式) */
+body[data-plugin-multi-theme="minimalist"] .layout-tab-bar {
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+body[data-plugin-multi-theme="minimalist"] .layout-tab-bar:hover {
+    opacity: 1;
+}
+body[data-plugin-multi-theme="minimalist"] .protyle-background {
+    display: none !important;
+}
+
+/* 8. Pure Dark (暗黑模式) */
+body[data-plugin-multi-theme="dark"] {
+    --b3-theme-background: #000000;
+    --b3-theme-surface: #121212;
+    --b3-theme-on-background: #e0e0e0;
+    --b3-theme-on-surface: #ffffff;
+    --b3-border-color: #333333;
+    --b3-theme-primary: #bb86fc;
+    --b3-theme-primary-light: rgba(187, 134, 252, 0.2);
+}
+
+/* 9. Parchment (羊皮纸模式) */
+body[data-plugin-multi-theme="parchment"] {
+    --b3-theme-background: #f1e4c3;
+    --b3-theme-surface: #e2d1a7;
+    --b3-theme-on-background: #3e2723;
+    --b3-border-color: #d7ccc8;
+    --b3-font-family: "Times New Roman", Times, serif;
+}
+
+/* 10. Cyberpunk (赛博朋克模式) */
+body[data-plugin-multi-theme="cyberpunk"] {
+    --b3-theme-background: #0d0221;
+    --b3-theme-surface: #261447;
+    --b3-theme-on-background: #00ffcc;
+    --b3-theme-on-surface: #ff00ff;
+    --b3-border-color: #fcee0a;
+    --b3-theme-primary: #fcee0a;
+    --b3-theme-primary-light: rgba(252, 238, 10, 0.2);
+}
+
+/* 11. Aurora (极光模式) */
+body[data-plugin-multi-theme="aurora"] {
+    --b3-theme-background: linear-gradient(135deg, #1d2671 0%, #c33764 100%);
+    --b3-theme-surface: rgba(255, 255, 255, 0.1);
+    --b3-theme-on-background: #ffffff;
+    --b3-border-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+}
+
+/* 12. Typewriter (打字机模式) */
+body[data-plugin-multi-theme="typewriter"] {
+    --b3-theme-background: #f5f5f5;
+    --b3-theme-surface: #e0e0e0;
+    --b3-theme-on-background: #212121;
+    --b3-border-color: #9e9e9e;
+    --b3-font-family: "Courier New", Courier, monospace;
+    text-shadow: 1px 1px 0px rgba(0,0,0,0.1);
+}
